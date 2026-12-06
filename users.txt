@@ -1,0 +1,7 @@
+# id|name|passHash|role|suspended|plate|vtype|online|loc|earnings|ratingSum|ratingCount
+A001|System Admin|a3737979fe04d906|2|0|||0|0|0.00|0|0
+D001|Ali Raza|1d0441941b2e693f|1|0|BIK-101|Bike|1|0|0.00|0|0
+D002|Hamza Khan|1d0441941b2e693f|1|0|CAR-202|Car|1|4|0.00|0|0
+D003|Bilal Ahmed|1d0441941b2e693f|1|0|VAN-303|Van|1|8|0.00|0|0
+P001|Mudasir Jamal|f33d47656d014ea2|0|0|||0|0|0.00|0|0
+P002|Ayesha Khan|f33d47656d014ea2|0|0|||0|0|0.00|0|0

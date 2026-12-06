@@ -1,0 +1,15 @@
+# id|name|zone(0=Campus,1=Intercity)|active
+0|Main Gate|0|1
+1|Admin Block|0|1
+2|Academic Block|0|1
+3|Library|0|1
+4|Hostel Area|0|1
+5|Girls Hostel|0|1
+6|Sports Complex|0|1
+7|Cafeteria|0|1
+8|Topi Bus Stop|1|1
+9|Swabi Terminal|1|1
+10|Islamabad Terminal|1|1
+11|Peshawar Terminal|1|1
+12|Rawalpindi Terminal|1|1
+13|Mardan Terminal|1|1

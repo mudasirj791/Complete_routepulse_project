@@ -1,0 +1,1 @@
+# completed trips: id|passenger|driver|pickup|dest|km|eta|fare|type|urgent|status|zone|rating|seq
